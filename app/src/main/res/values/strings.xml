@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">TestApp1</string>
+    <string name="title_text">ANR Trigger Test</string>
+    <string name="button_text">Trigger ANR</string>
 </resources>
